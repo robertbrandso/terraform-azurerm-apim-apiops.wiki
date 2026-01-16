@@ -216,5 +216,29 @@ Default: `"tagsInformation.json"`
 
 # Outputs
 
-No outputs.
+The following outputs are exported:
+
+## <a name="output_api_management"></a> [api\_management](#output\_api\_management)
+
+Description: The API Management resource.
+
+## <a name="output_api_version_sets"></a> [api\_version\_sets](#output\_api\_version\_sets)
+
+Description: The API Version Sets created.
+
+## <a name="output_apis"></a> [apis](#output\_apis)
+
+Description: The APIs created.
+
+## <a name="output_backends"></a> [backends](#output\_backends)
+
+Description: The Backends created.
+
+## <a name="output_named_values"></a> [named\_values](#output\_named\_values)
+
+Description: The Named Values created.
+
+## <a name="output_products"></a> [products](#output\_products)
+
+Description: The Products created.
 <!-- END_TF_DOCS -->
